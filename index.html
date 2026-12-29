@@ -37,7 +37,7 @@
     {
       "@type": "ItemList",
       "name": "Muse Directory listings",
-      "numberOfItems": 19,
+      "numberOfItems": 20,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -171,6 +171,13 @@
           "name": "Muse Gadget Mods",
           "url": "https://github.com/fabioc-aloha/muse-gadget-mods",
           "description": "Custom firmware for a DIY Muse gadget: a Waveshare ESP32-S3 round AMOLED board running builds based on Meta's Muse Gadget SDK, with a voice-assistant edition and Freddy's Arcade, a standalone games firmware with an on-device synthesized voice."
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Museville",
+          "url": "https://correax.com/museville",
+          "description": "A small bay town where ten independent AI residents live out fifteen days, designed, built, and run entirely in Muse. Playable in the browser: the town board, the residents' journals, the laws they pass, and Kit Marlowe's chronicle, Kit's Corner. Source: github.com/fabioc-aloha/museville."
         }
       ]
     }
@@ -222,6 +229,7 @@
     <button class="chip" data-f="skills">Skills</button>
     <button class="chip" data-f="connectors">Connectors</button>
     <button class="chip" data-f="tools">Tools</button>
+    <button class="chip" data-f="showcase">Built with Muse</button>
     <button class="chip" data-f="hubs">Hubs and lists</button>
     <button class="chip" data-f="community">Communities</button>
   </div>
@@ -251,6 +259,8 @@ const LISTINGS = [
   {name:"Top Muse AI Projects", url:"https://github.com/MuseAiBot/Top-MuseAi-Projects", by:"MuseAiBot", cat:"tools", desc:"A searchable static catalog of 237 public GitHub repositories about Meta Muse. A map for digging further.", tags:["catalog","github"]},
   {name:"muse-discord", url:"https://github.com/cszach/muse-discord", by:"cszach", cat:"tools", desc:"Open-source base for running your Muse as a Discord bot: mention and DM replies, welcome and media plugins, and a watchdog that keeps it online.", tags:["discord","bot"]},
   {name:"Muse Gadget SDK", url:"https://github.com/facebookincubator/muse-gadget-sdk", by:"Meta (official)", cat:"tools", desc:"Meta's open-source ESP32 firmware and Linux SDK for building your own Muse hardware: displays, buttons, sensors, and actuators.", tags:["hardware","sdk","official"]},
+  // Built with Muse
+  {name:"Museville", url:"https://correax.com/museville", by:"Fabio Correa", cat:"showcase", desc:"A small bay town where ten independent AI residents live out fifteen days, designed, built, and run entirely in Muse. Playable in the browser: the town board, the residents' journals, the laws they pass, and Kit Marlowe's chronicle, Kit's Corner. Source: github.com/fabioc-aloha/museville.", tags:["game","simulation","town","agents"]},
   // Hubs and lists
   {name:"Awesome Muse", url:"https://github.com/cszach/awesome-muse", by:"cszach", cat:"hubs", desc:"A curated list of the best guides, use cases, tools, and news for Muse. Hand-picked, not exhaustive. The original list of this genre.", tags:["list","guides","news"]},
   {name:"All Things Muse: The Muse Directory", url:"https://www.allthingsmuse.com/directory/", by:"All Things Muse", cat:"hubs", desc:"Every connector and skill its team has tracked for Muse, organized by the job it handles, plus real things people did with Muse.", tags:["directory","connectors","skills"]},
@@ -260,7 +270,7 @@ const LISTINGS = [
   {name:"r/MuseAssistant", url:"https://www.reddit.com/r/MuseAssistant/", by:"Reddit community", cat:"community", desc:"A second Reddit home for Muse builds and discussion.", tags:["reddit"]},
   {name:"Muse AI Community (Facebook)", url:"https://www.facebook.com/groups/1581622962920641/", by:"Facebook community", cat:"community", desc:"Facebook group for Muse news, tips, and invite codes.", tags:["facebook","group"]},
 ];
-const SECTIONS = [["featured","From this house"],["skills","Skills and catalogs"],["connectors","Connectors"],["tools","Tools and servers"],["hubs","Hubs and lists"],["community","Communities"]];
+const SECTIONS = [["featured","From this house"],["skills","Skills and catalogs"],["connectors","Connectors"],["tools","Tools and servers"],["showcase","Built with Muse"],["hubs","Hubs and lists"],["community","Communities"]];
 const main = document.getElementById('main');
 function render(filter, q) {
   main.innerHTML = "";

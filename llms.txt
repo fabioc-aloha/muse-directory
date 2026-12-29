@@ -29,6 +29,9 @@
 - [muse-discord](https://github.com/cszach/muse-discord): Open-source base for running your Muse as a Discord bot: mention and DM replies, welcome and media plugins, and a watchdog that keeps it online. (by cszach)
 - [Muse Gadget SDK](https://github.com/facebookincubator/muse-gadget-sdk): Meta's open-source ESP32 firmware and Linux SDK for building your own Muse hardware: displays, buttons, sensors, and actuators. (by Meta (official))
 
+## Built with Muse
+- [Museville](https://correax.com/museville): A small bay town where ten independent AI residents live out fifteen days, designed, built, and run entirely in Muse. Playable in the browser: the town board, the residents' journals, the laws they pass, and Kit Marlowe's chronicle, Kit's Corner. Source: github.com/fabioc-aloha/museville. (by Fabio Correa)
+
 ## Hubs and lists
 - [Awesome Muse](https://github.com/cszach/awesome-muse): A curated list of the best guides, use cases, tools, and news for Muse. Hand-picked, not exhaustive. The original list of this genre. (by cszach)
 - [All Things Muse: The Muse Directory](https://www.allthingsmuse.com/directory/): Every connector and skill its team has tracked for Muse, organized by the job it handles, plus real things people did with Muse. (by All Things Muse)
