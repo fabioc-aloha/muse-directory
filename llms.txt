@@ -1,0 +1,38 @@
+# The Muse Directory
+
+> A directory of complete, adoptable projects for Meta Muse owners: maintenance hubs, DJ skills, critical thinking frameworks, MCP servers, skills catalogs, and communities. Unofficial, not Meta. Not affiliated with Meta.
+
+## From this house
+- [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox): A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. (by Fabio Correa)
+- [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj): Journey playlists on Spotify, YouTube, and Apple Music, built from your own library and taste profile. Three DJ skills plus evidence-first YouTube research, draft-first and approval-gated. (by Fabio Correa)
+- [Alex ACT ONE for Muse](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse): 61 critical thinking skills for Muse: hypothesis primacy, disconfirmation, calibration, adversarial self-probe. README in 11 languages. (by Fabio Correa)
+- [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools): An MCP server for evidence-first YouTube research: search and metadata with your own free API key, transcripts with none. The engine behind the Freddy Method research skill. (by Fabio Correa)
+- [Muse OS](https://github.com/fuzionix/muse-os): The community project that started the wave: a spec your Muse reads to build its own OS-style Space, phase by phase. The Muse Toolbox Space specs were adapted from it, with credit. (by fuzionix (Taylon Chan))
+
+## Skills and catalogs
+- [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj): Journey playlists on Spotify, YouTube, and Apple Music, built from your own library and taste profile. Three DJ skills plus evidence-first YouTube research, draft-first and approval-gated. (by Fabio Correa)
+- [Alex ACT ONE for Muse](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse): 61 critical thinking skills for Muse: hypothesis primacy, disconfirmation, calibration, adversarial self-probe. README in 11 languages. (by Fabio Correa)
+- [Awesome Muse Skills](https://github.com/aicodedecode/awesome-muse-skills): A community catalog of thousands of agent skills for Muse, curated and safety-reviewed, with a live searchable website at museaicodes.com. (by aicodedecode (Abhit Tomar))
+- [Skill Harbor](https://theskillharbor.com/): An open directory of AI skills for Muse: search in plain words, read real product pages with version history, and buy directly from sellers when a skill is paid. (by Skill Harbor)
+- [Muse Hub](https://github.com/Atlas-Agents-Hub/muse-hub): Specialist assistants, a searchable skills library, workflows, and working Spaces like Planner and Task Board for customizing Muse. (by Atlas Agents Hub)
+
+## Connectors
+- [Awesome Muse Connectors](https://github.com/Anil-matcha/awesome-muse-connectors): A source-backed catalog of Muse integrations and 150 community connector skills, with capability, authentication, and permission notes. (by Anil-matcha)
+
+## Tools and servers
+- [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox): A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. (by Fabio Correa)
+- [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools): An MCP server for evidence-first YouTube research: search and metadata with your own free API key, transcripts with none. The engine behind the Freddy Method research skill. (by Fabio Correa)
+- [Muse OS](https://github.com/fuzionix/muse-os): The community project that started the wave: a spec your Muse reads to build its own OS-style Space, phase by phase. The Muse Toolbox Space specs were adapted from it, with credit. (by fuzionix (Taylon Chan))
+- [Top Muse AI Projects](https://github.com/MuseAiBot/Top-MuseAi-Projects): A searchable static catalog of 237 public GitHub repositories about Meta Muse. A map for digging further. (by MuseAiBot)
+- [muse-discord](https://github.com/cszach/muse-discord): Open-source base for running your Muse as a Discord bot: mention and DM replies, welcome and media plugins, and a watchdog that keeps it online. (by cszach)
+- [Muse Gadget SDK](https://github.com/facebookincubator/muse-gadget-sdk): Meta's open-source ESP32 firmware and Linux SDK for building your own Muse hardware: displays, buttons, sensors, and actuators. (by Meta (official))
+
+## Hubs and lists
+- [Awesome Muse](https://github.com/cszach/awesome-muse): A curated list of the best guides, use cases, tools, and news for Muse. Hand-picked, not exhaustive. The original list of this genre. (by cszach)
+- [All Things Muse: The Muse Directory](https://www.allthingsmuse.com/directory/): Every connector and skill its team has tracked for Muse, organized by the job it handles, plus real things people did with Muse. (by All Things Muse)
+- [museaicodes.com](https://museaicodes.com): An independent guide hub for Muse: guides, the searchable skills catalog, specialist kits, and daily news. (by aicodedecode)
+
+## Communities
+- [r/MuseAgent](https://www.reddit.com/r/MuseAgent/): The main subreddit for Muse owners and builders: showcases, questions, and project announcements. (by Reddit community)
+- [r/MuseAssistant](https://www.reddit.com/r/MuseAssistant/): A second Reddit home for Muse builds and discussion. (by Reddit community)
+- [Muse AI Community (Facebook)](https://www.facebook.com/groups/1581622962920641/): Facebook group for Muse news, tips, and invite codes. (by Facebook community)
