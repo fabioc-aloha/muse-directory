@@ -7,6 +7,7 @@
 - [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj): Journey playlists on Spotify, YouTube, and Apple Music, built from your own library and taste profile. Three DJ skills plus evidence-first YouTube research, draft-first and approval-gated. (by Fabio Correa)
 - [Alex ACT ONE for Muse](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse): 61 critical thinking skills for Muse: hypothesis primacy, disconfirmation, calibration, adversarial self-probe. README in 11 languages. (by Fabio Correa)
 - [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools): An MCP server for evidence-first YouTube research: search and metadata with your own free API key, transcripts with none. The engine behind the Freddy Method research skill. (by Fabio Correa)
+- [Muse Gadget Mods](https://github.com/fabioc-aloha/muse-gadget-mods): Custom firmware for a DIY Muse gadget: a Waveshare ESP32-S3 round AMOLED board running builds based on Meta's Muse Gadget SDK, with a voice-assistant edition and Freddy's Arcade, a standalone games firmware with an on-device synthesized voice. (by Fabio Correa)
 - [Muse OS](https://github.com/fuzionix/muse-os): The community project that started the wave: a spec your Muse reads to build its own OS-style Space, phase by phase. The Muse Toolbox Space specs were adapted from it, with credit. (by fuzionix (Taylon Chan))
 
 ## Skills and catalogs
@@ -22,6 +23,7 @@
 ## Tools and servers
 - [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox): A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. (by Fabio Correa)
 - [YouTube MCP Tools](https://github.com/fabioc-aloha/youtube-mcp-tools): An MCP server for evidence-first YouTube research: search and metadata with your own free API key, transcripts with none. The engine behind the Freddy Method research skill. (by Fabio Correa)
+- [Muse Gadget Mods](https://github.com/fabioc-aloha/muse-gadget-mods): Custom firmware for a DIY Muse gadget: a Waveshare ESP32-S3 round AMOLED board running builds based on Meta's Muse Gadget SDK, with a voice-assistant edition and Freddy's Arcade, a standalone games firmware with an on-device synthesized voice. (by Fabio Correa)
 - [Muse OS](https://github.com/fuzionix/muse-os): The community project that started the wave: a spec your Muse reads to build its own OS-style Space, phase by phase. The Muse Toolbox Space specs were adapted from it, with credit. (by fuzionix (Taylon Chan))
 - [Top Muse AI Projects](https://github.com/MuseAiBot/Top-MuseAi-Projects): A searchable static catalog of 237 public GitHub repositories about Meta Muse. A map for digging further. (by MuseAiBot)
 - [muse-discord](https://github.com/cszach/muse-discord): Open-source base for running your Muse as a Discord bot: mention and DM replies, welcome and media plugins, and a watchdog that keeps it online. (by cszach)
